@@ -1,0 +1,1 @@
+bash\ngit add .\ngit commit -m "Rename main.jsx to index.jsx to fix build"\ngit push\n
