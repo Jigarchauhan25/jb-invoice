@@ -1,0 +1,1 @@
+bash\ngit add .\ngit commit -m "Fix lint error"\ngit push\n
